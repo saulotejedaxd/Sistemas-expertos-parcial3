@@ -1,23 +1,22 @@
-# Sistemas expertos — 3er parcial
+# Sistemas Expertos — Tercer parcial
 
-**Saulo Jaziel Tejeda Valle · 23310404 · CETI**
+**Saulo Jaziel Tejeda Valle · Registro 23310404 · CETI**
 
-Este repositorio contiene la extensión funcional del [motor del segundo parcial](https://github.com/saulotejedaxd/Sistemas_expertos_P2/tree/main/version_final), incluida su versión original, el análisis de reglas en español, los árboles semánticos y las nuevas funciones del tercer parcial.
+Este repositorio contiene una copia de la extensión desarrollada sobre el segundo parcial. **Para cumplir el requisito de conservar el mismo repositorio**, utiliza la entrega publicada en [Sistemas_expertos_P2/3er-parcial](https://github.com/saulotejedaxd/Sistemas_expertos_P2/tree/main/3er-parcial).
 
-## Empezar
+El código y las instrucciones de instalación están en **[3er-parcial/README.md](3er-parcial/README.md)**.
 
-Abre **[3er-parcial/README.md](3er-parcial/README.md)**. Para Windows: descarga el repositorio ZIP, descomprímelo, entra en `3er-parcial` y ejecuta `Iniciar_Saulo.bat`. Para una demostración que no altere la base original, ejecuta `Demo_Saulo.bat`.
+## Windows (Python 3.13)
 
-Incluye encadenamiento hacia adelante, encadenamiento hacia atrás con trazas, interfaz de voz opcional (SpeechRecognition, PyAudio, pyttsx3), base JSON original, modelos SAT/tableaux, pruebas automáticas y [guion del video](3er-parcial/GUION_VIDEO_2-3_MIN.md).
+Descarga y descomprime el repositorio. Abre la carpeta `3er-parcial` en el Explorador de archivos, escribe `cmd` en la barra de direcciones y ejecuta **una línea a la vez**:
 
-## Verificar
-
-En la carpeta `3er-parcial`:
-
-```powershell
-py -3 -m unittest test_p3 -v
-py -3 -m unittest test_conectores test_error_solo_si test_sistema -v
-py -m pip install -r requirements-voz.txt
+```bat
+py -3.13 -m pip install -r requirements-voz.txt
+py -3.13 -c "import pyaudio, speech_recognition, pyttsx3; print('VOZ LISTA')"
+py -3.13 -m unittest test_p3 test_conectores test_error_solo_si test_sistema test_voz_p3 -v
+py -3.13 p3_saulo.py --demo
 ```
 
-**Origen:** [repositorio del segundo parcial](https://github.com/saulotejedaxd/Sistemas_expertos_P2). Este repositorio independiente se utiliza a petición del alumno, aunque el enunciado académico recomienda mantener la carpeta `3er-parcial` en el repositorio original. El curso/insignia externo no forman parte de este código.
+Con `--demo` utiliza una base separada para enseñar el encadenamiento adelante, atrás y `Dictar META`: **«Juan puede graduarse»**. `VOZ LISTA` solo confirma las bibliotecas; también deben probarse micrófono y bocinas con hardware real.
+
+**[Guion del video de 2–3 minutos](3er-parcial/GUION_VIDEO_2-3_MIN.md)**.
