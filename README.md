@@ -1,22 +1,30 @@
-# Sistemas Expertos — Tercer parcial
+# Sistemas Expertos — Tercer Parcial
 
-**Saulo Jaziel Tejeda Valle · Registro 23310404 · CETI**
+**Saulo Jaziel Tejeda Valle · CETI · Registro 23310404**
 
-Este repositorio contiene una copia de la extensión desarrollada sobre el segundo parcial. **Para cumplir el requisito de conservar el mismo repositorio**, utiliza la entrega publicada en [Sistemas_expertos_P2/3er-parcial](https://github.com/saulotejedaxd/Sistemas_expertos_P2/tree/main/3er-parcial).
+Extensión de un sistema experto de lógica proposicional implementado en Python. Incluye análisis de reglas en español, árboles semánticos, encadenamiento hacia adelante y hacia atrás, y un módulo de entrada y salida por voz.
 
-El código y las instrucciones de instalación están en **[3er-parcial/README.md](3er-parcial/README.md)**.
+El desarrollo continúa el [proyecto del segundo parcial](https://github.com/saulotejedaxd/Sistemas_expertos_P2), cuyas versiones se conservan en el repositorio original.
 
-## Windows (Python 3.13)
+## Código y documentación
 
-Descarga y descomprime el repositorio. Abre la carpeta `3er-parcial` en el Explorador de archivos, escribe `cmd` en la barra de direcciones y ejecuta **una línea a la vez**:
+El programa, sus dependencias, casos de prueba y ejemplos se encuentran en [`3er-parcial/`](3er-parcial/).
+
+**[Leer documentación del proyecto](3er-parcial/README.md)**
+
+### Inicio rápido (Windows)
+
+Con Python 3.13 instalado, abrir CMD desde la carpeta `3er-parcial` y ejecutar:
 
 ```bat
 py -3.13 -m pip install -r requirements-voz.txt
-py -3.13 -c "import pyaudio, speech_recognition, pyttsx3; print('VOZ LISTA')"
-py -3.13 -m unittest test_p3 test_conectores test_error_solo_si test_sistema test_voz_p3 -v
+py -3.13 p3_saulo.py
+```
+
+Para ejecutar el caso de demostración sin modificar la base de conocimiento principal:
+
+```bat
 py -3.13 p3_saulo.py --demo
 ```
 
-Con `--demo` utiliza una base separada para enseñar el encadenamiento adelante, atrás y `Dictar META`: **«Juan puede graduarse»**. `VOZ LISTA` solo confirma las bibliotecas; también deben probarse micrófono y bocinas con hardware real.
-
-**[Guion del video de 2–3 minutos](3er-parcial/GUION_VIDEO_2-3_MIN.md)**.
+La documentación del proyecto describe su estructura, requisitos de audio, funcionamiento de los encadenamientos y pruebas automatizadas.
